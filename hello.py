@@ -1,3 +1,8 @@
-print("HELLO WORLD!")
-print("My name is XeAn16.")
-print("This is my first Python code!")
+print("MY FIRST CALCULATOR")
+
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
+
+sum = num1 + num2
+
+print("The answer is:", sum)
